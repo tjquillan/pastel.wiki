@@ -1,4 +1,3 @@
-# Install
 This theme has only been tested to work with zplug. Please inform me on any compatibility or incompatibility.
 
 ### ZPlug
